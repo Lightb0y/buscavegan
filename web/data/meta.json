@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-11-16",
-  "total": 9067,
+  "actualizado": "2026-11-23",
+  "total": 9326,
   "por_estado": {
-    "apto": 3449,
-    "vegetariano": 1990,
-    "no_apto": 2193,
-    "revisar": 1435
+    "apto": 3654,
+    "vegetariano": 2014,
+    "no_apto": 2208,
+    "revisar": 1450
   },
   "por_fuente": {
     "ingredientes": 2595,
-    "ingredientes_super": 1988,
-    "sello_super": 1470,
-    "sin_datos": 1404,
-    "heuristica": 1032,
-    "ml": 162,
-    "certificacion_oficial": 121,
+    "ingredientes_super": 2152,
+    "sello_super": 1540,
+    "sin_datos": 1418,
+    "heuristica": 1033,
+    "ml": 166,
+    "certificacion_oficial": 127,
     "off_label": 109,
     "duplicado": 88,
     "off_analysis": 84,
@@ -24,22 +24,22 @@
     {
       "nombre": "Aceites y grasas",
       "slug": "aceites-y-grasas",
-      "total": 55
+      "total": 59
     },
     {
       "nombre": "Azúcar y endulzantes",
       "slug": "azucar-y-endulzantes",
-      "total": 72
+      "total": 82
     },
     {
       "nombre": "Bebidas alcohólicas",
       "slug": "bebidas-alcoholicas",
-      "total": 482
+      "total": 622
     },
     {
       "nombre": "Bebidas sin alcohol",
       "slug": "bebidas-sin-alcohol",
-      "total": 1205
+      "total": 1210
     },
     {
       "nombre": "Bebidas vegetales",
@@ -49,17 +49,17 @@
     {
       "nombre": "Carnes y fiambres",
       "slug": "carnes-y-fiambres",
-      "total": 294
+      "total": 296
     },
     {
       "nombre": "Cereales, pastas y legumbres",
       "slug": "cereales-pastas-y-legumbres",
-      "total": 461
+      "total": 470
     },
     {
       "nombre": "Comidas preparadas",
       "slug": "comidas-preparadas",
-      "total": 149
+      "total": 165
     },
     {
       "nombre": "Congelados",
@@ -69,7 +69,7 @@
     {
       "nombre": "Conservas",
       "slug": "conservas",
-      "total": 51
+      "total": 54
     },
     {
       "nombre": "Frutas y verduras",
@@ -94,27 +94,27 @@
     {
       "nombre": "Infusiones",
       "slug": "infusiones",
-      "total": 281
+      "total": 303
     },
     {
       "nombre": "Lácteos",
       "slug": "lacteos",
-      "total": 1276
+      "total": 1294
     },
     {
       "nombre": "Otros",
       "slug": "otros",
-      "total": 967
+      "total": 984
     },
     {
       "nombre": "Panificados",
       "slug": "panificados",
-      "total": 284
+      "total": 286
     },
     {
       "nombre": "Pescados y mariscos",
       "slug": "pescados-y-mariscos",
-      "total": 97
+      "total": 102
     },
     {
       "nombre": "Postres y helados",
@@ -124,7 +124,7 @@
     {
       "nombre": "Salsas y condimentos",
       "slug": "salsas-y-condimentos",
-      "total": 406
+      "total": 411
     },
     {
       "nombre": "Snacks salados",
@@ -139,12 +139,12 @@
     {
       "nombre": "Untables y mermeladas",
       "slug": "untables-y-mermeladas",
-      "total": 168
+      "total": 169
     }
   ],
-  "con_evidencia": 6455,
-  "con_ingredientes": 5212,
-  "confirmados": 6806,
+  "con_evidencia": 6695,
+  "con_ingredientes": 5471,
+  "confirmados": 7065,
   "fuente_legible": {
     "certificacion_oficial": "Certificado en el registro oficial de ANMAT",
     "off_label": "Declarado vegano por el fabricante",
