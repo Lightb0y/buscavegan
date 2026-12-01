@@ -1,65 +1,65 @@
 {
-  "actualizado": "2026-11-23",
-  "total": 9326,
+  "actualizado": "2026-12-01",
+  "total": 10518,
   "por_estado": {
-    "apto": 3654,
-    "vegetariano": 2014,
-    "no_apto": 2208,
-    "revisar": 1450
+    "apto": 4204,
+    "vegetariano": 2401,
+    "no_apto": 2326,
+    "revisar": 1587
   },
   "por_fuente": {
-    "ingredientes": 2595,
-    "ingredientes_super": 2152,
-    "sello_super": 1540,
-    "sin_datos": 1418,
-    "heuristica": 1033,
-    "ml": 166,
-    "certificacion_oficial": 127,
-    "off_label": 109,
-    "duplicado": 88,
-    "off_analysis": 84,
+    "ingredientes": 3111,
+    "ingredientes_super": 2437,
+    "sello_super": 1839,
+    "sin_datos": 1555,
+    "heuristica": 1018,
+    "ml": 144,
+    "certificacion_oficial": 136,
+    "off_label": 131,
+    "duplicado": 112,
+    "off_analysis": 21,
     "curaduria_humana": 14
   },
   "categorias": [
     {
       "nombre": "Aceites y grasas",
       "slug": "aceites-y-grasas",
-      "total": 59
+      "total": 56
     },
     {
       "nombre": "Azúcar y endulzantes",
       "slug": "azucar-y-endulzantes",
-      "total": 82
+      "total": 93
     },
     {
       "nombre": "Bebidas alcohólicas",
       "slug": "bebidas-alcoholicas",
-      "total": 622
+      "total": 698
     },
     {
       "nombre": "Bebidas sin alcohol",
       "slug": "bebidas-sin-alcohol",
-      "total": 1210
+      "total": 1298
     },
     {
       "nombre": "Bebidas vegetales",
       "slug": "bebidas-vegetales",
-      "total": 286
+      "total": 302
     },
     {
       "nombre": "Carnes y fiambres",
       "slug": "carnes-y-fiambres",
-      "total": 296
+      "total": 300
     },
     {
       "nombre": "Cereales, pastas y legumbres",
       "slug": "cereales-pastas-y-legumbres",
-      "total": 470
+      "total": 491
     },
     {
       "nombre": "Comidas preparadas",
       "slug": "comidas-preparadas",
-      "total": 165
+      "total": 175
     },
     {
       "nombre": "Congelados",
@@ -69,82 +69,82 @@
     {
       "nombre": "Conservas",
       "slug": "conservas",
-      "total": 54
+      "total": 56
     },
     {
       "nombre": "Frutas y verduras",
       "slug": "frutas-y-verduras",
-      "total": 112
+      "total": 126
     },
     {
       "nombre": "Galletitas y bizcochos",
       "slug": "galletitas-y-bizcochos",
-      "total": 884
+      "total": 1090
     },
     {
       "nombre": "Golosinas y chocolates",
       "slug": "golosinas-y-chocolates",
-      "total": 874
+      "total": 1118
     },
     {
       "nombre": "Huevos",
       "slug": "huevos",
-      "total": 41
+      "total": 40
     },
     {
       "nombre": "Infusiones",
       "slug": "infusiones",
-      "total": 303
+      "total": 341
     },
     {
       "nombre": "Lácteos",
       "slug": "lacteos",
-      "total": 1294
+      "total": 1351
     },
     {
       "nombre": "Otros",
       "slug": "otros",
-      "total": 984
+      "total": 1143
     },
     {
       "nombre": "Panificados",
       "slug": "panificados",
-      "total": 286
+      "total": 315
     },
     {
       "nombre": "Pescados y mariscos",
       "slug": "pescados-y-mariscos",
-      "total": 102
+      "total": 108
     },
     {
       "nombre": "Postres y helados",
       "slug": "postres-y-helados",
-      "total": 142
+      "total": 162
     },
     {
       "nombre": "Salsas y condimentos",
       "slug": "salsas-y-condimentos",
-      "total": 411
+      "total": 493
     },
     {
       "nombre": "Snacks salados",
       "slug": "snacks-salados",
-      "total": 317
+      "total": 372
     },
     {
       "nombre": "Suplementos y dietéticos",
       "slug": "suplementos-y-dieteticos",
-      "total": 73
+      "total": 91
     },
     {
       "nombre": "Untables y mermeladas",
       "slug": "untables-y-mermeladas",
-      "total": 169
+      "total": 209
     }
   ],
-  "con_evidencia": 6695,
-  "con_ingredientes": 5471,
-  "confirmados": 7065,
+  "con_evidencia": 7787,
+  "con_ingredientes": 8588,
+  "confirmados": 8426,
   "fuente_legible": {
     "certificacion_oficial": "Certificado en el registro oficial de ANMAT",
     "off_label": "Declarado vegano por el fabricante",
