@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-01",
-  "total": 10518,
+  "actualizado": "2027-01-01",
+  "total": 10873,
   "por_estado": {
-    "apto": 4204,
-    "vegetariano": 2401,
-    "no_apto": 2326,
-    "revisar": 1587
+    "apto": 4328,
+    "vegetariano": 2474,
+    "no_apto": 2441,
+    "revisar": 1630
   },
   "por_fuente": {
-    "ingredientes": 3111,
-    "ingredientes_super": 2437,
-    "sello_super": 1839,
-    "sin_datos": 1555,
-    "heuristica": 1018,
-    "ml": 144,
-    "certificacion_oficial": 136,
-    "off_label": 131,
-    "duplicado": 112,
+    "ingredientes": 3144,
+    "ingredientes_super": 2596,
+    "sello_super": 1891,
+    "sin_datos": 1595,
+    "heuristica": 1073,
+    "ml": 143,
+    "certificacion_oficial": 143,
+    "off_label": 136,
+    "duplicado": 117,
     "off_analysis": 21,
     "curaduria_humana": 14
   },
@@ -24,67 +24,67 @@
     {
       "nombre": "Aceites y grasas",
       "slug": "aceites-y-grasas",
-      "total": 56
+      "total": 59
     },
     {
       "nombre": "Azúcar y endulzantes",
       "slug": "azucar-y-endulzantes",
-      "total": 93
+      "total": 96
     },
     {
       "nombre": "Bebidas alcohólicas",
       "slug": "bebidas-alcoholicas",
-      "total": 698
+      "total": 711
     },
     {
       "nombre": "Bebidas sin alcohol",
       "slug": "bebidas-sin-alcohol",
-      "total": 1298
+      "total": 1343
     },
     {
       "nombre": "Bebidas vegetales",
       "slug": "bebidas-vegetales",
-      "total": 302
+      "total": 303
     },
     {
       "nombre": "Carnes y fiambres",
       "slug": "carnes-y-fiambres",
-      "total": 300
+      "total": 308
     },
     {
       "nombre": "Cereales, pastas y legumbres",
       "slug": "cereales-pastas-y-legumbres",
-      "total": 491
+      "total": 494
     },
     {
       "nombre": "Comidas preparadas",
       "slug": "comidas-preparadas",
-      "total": 175
+      "total": 176
     },
     {
       "nombre": "Congelados",
       "slug": "congelados",
-      "total": 90
+      "total": 91
     },
     {
       "nombre": "Conservas",
       "slug": "conservas",
-      "total": 56
+      "total": 57
     },
     {
       "nombre": "Frutas y verduras",
       "slug": "frutas-y-verduras",
-      "total": 126
+      "total": 125
     },
     {
       "nombre": "Galletitas y bizcochos",
       "slug": "galletitas-y-bizcochos",
-      "total": 1090
+      "total": 1199
     },
     {
       "nombre": "Golosinas y chocolates",
       "slug": "golosinas-y-chocolates",
-      "total": 1118
+      "total": 1153
     },
     {
       "nombre": "Huevos",
@@ -94,42 +94,42 @@
     {
       "nombre": "Infusiones",
       "slug": "infusiones",
-      "total": 341
+      "total": 354
     },
     {
       "nombre": "Lácteos",
       "slug": "lacteos",
-      "total": 1351
+      "total": 1383
     },
     {
       "nombre": "Otros",
       "slug": "otros",
-      "total": 1143
+      "total": 1167
     },
     {
       "nombre": "Panificados",
       "slug": "panificados",
-      "total": 315
+      "total": 327
     },
     {
       "nombre": "Pescados y mariscos",
       "slug": "pescados-y-mariscos",
-      "total": 108
+      "total": 112
     },
     {
       "nombre": "Postres y helados",
       "slug": "postres-y-helados",
-      "total": 162
+      "total": 164
     },
     {
       "nombre": "Salsas y condimentos",
       "slug": "salsas-y-condimentos",
-      "total": 493
+      "total": 500
     },
     {
       "nombre": "Snacks salados",
       "slug": "snacks-salados",
-      "total": 372
+      "total": 407
     },
     {
       "nombre": "Suplementos y dietéticos",
@@ -139,12 +139,12 @@
     {
       "nombre": "Untables y mermeladas",
       "slug": "untables-y-mermeladas",
-      "total": 209
+      "total": 213
     }
   ],
-  "con_evidencia": 7787,
-  "con_ingredientes": 8588,
-  "confirmados": 8426,
+  "con_evidencia": 8048,
+  "con_ingredientes": 8868,
+  "confirmados": 8711,
   "fuente_legible": {
     "certificacion_oficial": "Certificado en el registro oficial de ANMAT",
     "off_label": "Declarado vegano por el fabricante",
